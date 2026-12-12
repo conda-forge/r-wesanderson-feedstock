@@ -3,7 +3,7 @@
 
 package:
   name: r-wesanderson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c92e5604e1e149e00f49fd236c6ab8cd09d96106eb14479f7839e6996bf95e4e
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
